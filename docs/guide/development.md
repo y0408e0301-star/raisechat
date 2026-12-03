@@ -63,7 +63,7 @@ npm ci
 
 README の画像と動画（`docs/images/`）は、[frontend/screenshots/](../../frontend/screenshots/) のスクリプトで撮ります。テストではないので、`npm run test:e2e` とは設定を分け、CI では動かしません。
 
-1. 上の「起動する」のとおりに 3 つを起動し、S3 の開発用バケットに読み書きできる AWS の鍵と、ffmpeg（動画を GIF・MP4 にする）を用意します
+1. 上の「起動する」のとおりに 3 つを起動し、S3 の開発用バケットに読み書きできる AWS の鍵（`aws` コマンドも使います）、ffmpeg（動画を GIF・MP4 にする）、Microsoft Edge（撮るブラウザ）を用意します
 2. `frontend` で `npm run screenshots` を実行します（1 分ほど）
 
 前回のサンプルのユーザー（ID が `demo_` で始まる）のワークスペース・アバターを S3 と DB から消し、同じデータを API で入れ直してから撮ります。添付とアバターは、写真の代わりに SVG で描いた画像を使います（[scenes.ts](../../frontend/screenshots/scenes.ts)）。

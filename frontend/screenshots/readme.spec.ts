@@ -14,7 +14,8 @@ import { avatar, loginDraft, logoA, logoB } from './scenes.ts'
 
 const BASE = 'http://localhost:5173'
 const PASSWORD = 'demo-pass1'
-const BUCKET = 'rc-files-dev-467112307516'
+// S3 の開発用バケット（e2e/cleanup.ts と同じく、環境変数 S3_BUCKET で変えられる）
+const BUCKET = process.env.S3_BUCKET ?? 'rc-files-dev-467112307516'
 const ROOT = new URL('../..', import.meta.url)
 const OUT = new URL('../../docs/images/', import.meta.url)
 
