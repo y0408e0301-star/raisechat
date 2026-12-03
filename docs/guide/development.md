@@ -59,6 +59,22 @@ npm ci
 - API サーバー・画面：それぞれのターミナルで `Ctrl + C`
 - データベース：`docker compose down`（データは残ります）
 
+## README のスクリーンショットと動画
+
+README の画像と動画（`docs/images/`）は、[frontend/screenshots/](../../frontend/screenshots/) のスクリプトで撮ります。テストではないので、`npm run test:e2e` とは設定を分け、CI では動かしません。
+
+1. 上の「起動する」のとおりに 3 つを起動し、S3 の開発用バケットに読み書きできる AWS の鍵と、ffmpeg（動画を GIF・MP4 にする）を用意します
+2. `frontend` で `npm run screenshots` を実行します（1 分ほど）
+
+前回のサンプルのユーザー（ID が `demo_` で始まる）のワークスペース・アバターを S3 と DB から消し、同じデータを API で入れ直してから撮ります。添付とアバターは、写真の代わりに SVG で描いた画像を使います（[scenes.ts](../../frontend/screenshots/scenes.ts)）。
+
+| ファイル | 中身 |
+| --- | --- |
+| `channel.png` | パソコンの幅（1280px）のチャンネル |
+| `thread.png` | スレッドのパネル |
+| `channel-mobile.png` | スマートフォンの幅（375px）のチャンネル |
+| `demo.gif`・`demo.mp4` | 操作の録画（メンション・リアルタイムの受信・リアクション・スレッド・DM）。GIF は README 用、MP4 はポートフォリオのサイト用 |
+
 ## API の仕様書（OpenAPI）
 
 仕様書は API のコード（Controller と record）から springdoc-openapi で作ります。手で直しません（[基本設計書 2.1](../design/basic-design.md#21-api-の詳細設計)）。
