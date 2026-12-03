@@ -39,10 +39,11 @@ docs/
 │   └── operation-manual.md            … 操作マニュアル（利用者向けの使い方）
 ├── guide/                             … 開発者向けガイド（手元で開発・テスト・公開する手順）
 │   ├── README.md                      … ガイドの一覧
-│   ├── development.md                 … 開発環境（準備・起動と停止・API の仕様書・ログ）
+│   ├── development.md                 … 開発環境（準備・起動と停止・README の画像・API の仕様書・ログ）
 │   ├── testing.md                     … テストとコードチェック（E2E を含む）
 │   ├── performance.md                 … 性能テスト
 │   └── deploy.md                      … 公開環境（スクリプトと注意）
+├── images/                            … README のスクリーンショットと動画（frontend で npm run screenshots）
 ├── tech-stack.md                      … 技術スタック定義書
 └── development-plan.md                … 開発計画書（作る順番と進み具合）
 ```
